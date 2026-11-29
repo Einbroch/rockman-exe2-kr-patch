@@ -1,0 +1,45 @@
+{
+ "schema_version": 1,
+ "kind": "github_release_publication_receipt",
+ "repository": "Einbroch/rockman-exe2-kr-patch",
+ "tag": "v0.9.32",
+ "release_id": 462105805,
+ "html_url": "https://github.com/Einbroch/rockman-exe2-kr-patch/releases/tag/v0.9.32",
+ "name": "록맨 에그제 2 한글패치 V0.9.32 — 새 한글 타이틀 로고 (프리릴리스)",
+ "draft": false,
+ "prerelease": true,
+ "target_commitish": "main",
+ "tag_commit": "32cdba89e7dbd95b03e3e7607bc656756f3ce9e2",
+ "remote_tag_commit": "32cdba89e7dbd95b03e3e7607bc656756f3ce9e2",
+ "published_at": "2026-11-29T05:52:53Z",
+ "rom_included": false,
+ "save_included": false,
+ "candidate_rom_sha256": "92b08ad7a640a63de052d2c7c71b73ca87c23d31ae8d0079332d47d22793e1bf",
+ "assets": [
+  {
+   "name": "EXE2_Rev1_KR_V0.9.32_NewLogo.xdelta",
+   "server_size": 417241,
+   "local_size": 417241,
+   "server_digest": "sha256:57cce4a2b20681ff4b3734116d5623468bc48f4906e327f27ea845b0bcac584c",
+   "local_sha256": "57cce4a2b20681ff4b3734116d5623468bc48f4906e327f27ea845b0bcac584c",
+   "state": "uploaded",
+   "download_url": "https://github.com/Einbroch/rockman-exe2-kr-patch/releases/download/v0.9.32/EXE2_Rev1_KR_V0.9.32_NewLogo.xdelta"
+  },
+  {
+   "name": "EXE2_Rev1_KR_V0.9.32_NewLogo.zip",
+   "server_size": 940414,
+   "local_size": 940414,
+   "server_digest": "sha256:39f394e637a6b119ca6fbb64f7f88118eb8e0df04726169f3eee430bc3586741",
+   "local_sha256": "39f394e637a6b119ca6fbb64f7f88118eb8e0df04726169f3eee430bc3586741",
+   "state": "uploaded",
+   "download_url": "https://github.com/Einbroch/rockman-exe2-kr-patch/releases/download/v0.9.32/EXE2_Rev1_KR_V0.9.32_NewLogo.zip"
+  }
+ ],
+ "verified": {
+  "server_size_matches_local": true,
+  "server_digest_matches_local_sha256": true,
+  "asset_names": true,
+  "remote_tag_matches_local": true,
+  "body_matches_notes_file": true
+ }
+}

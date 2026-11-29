@@ -1,5 +1,11 @@
 # Handoff
 
+## [2026-11-29] [github-publication] [v0.9.32]
+
+- V0.9.32 프리릴리스 게시 완료: https://github.com/Einbroch/rockman-exe2-kr-patch/releases/tag/v0.9.32 (release ID 462105805). 태그 커밋 `32cdba89e7dbd95b03e3e7607bc656756f3ce9e2`, 소스도 같은 커밋으로 main 에 푸시했다.
+- 자산은 BPS ZIP 940,414 B와 xdelta 417,241 B 둘뿐이다. 서버 크기·다이제스트·원격 태그·본문이 로컬과 일치하고 draft=false/prerelease=true 다. ROM/저장 파일은 올리지 않았다. 구판 경고는 갱신하지 않았다.
+- 영수증: `analysis/github_release_v0932_publication.json`.
+
 ## [2026-11-29] [graphics] [V0.9.32]
 
 - 사용자 로고 교체 두 번. 첫 번째는 HD 그림(1717x916, `analysis/title_logo_ko_hd_user_redraw.webp`)을 7.154배로 줄여 넣었다(`tools/fit_hd_title_logo.py`, 스크래치 경로라 그대로는 안 돈다).
