@@ -1,0 +1,26 @@
+{
+  "status": "PASS_XDELTA_PATCH",
+  "patch_path": "D:\\Games\\Kor Patch\\CLude\\Rockman exe 2\\dist\\EXE2_Rev1_KR_V0.9.32_NewLogo.xdelta",
+  "patch_sha256": "57cce4a2b20681ff4b3734116d5623468bc48f4906e327f27ea845b0bcac584c",
+  "patch_size": 417241,
+  "source": {
+    "filename": "Battle Network Rockman EXE 2 (Japan) (Rev 1).gba",
+    "size": 8388608,
+    "sha256": "1afe35e1d00099d62cbddad43c2be3f0f3c3f0f333e8df54456076cb2df6a6b8"
+  },
+  "target": {
+    "filename": "exe2_rev1_kr_v0_9_32_logo.gba",
+    "size": 16777216,
+    "sha256": "92b08ad7a640a63de052d2c7c71b73ca87c23d31ae8d0079332d47d22793e1bf"
+  },
+  "format": "xdelta3 (VCDIFF)",
+  "tool": {
+    "path": "D:\\Games\\Kor Patch\\xdeltaUI 3.1\\xdelta.exe",
+    "sha256": "6855c01cf4a1662ba421e6f95370cf9afa2b3ab6c148473c63efe60d634dfb9a"
+  },
+  "expected_target_sha256": "92b08ad7a640a63de052d2c7c71b73ca87c23d31ae8d0079332d47d22793e1bf",
+  "deterministic": true,
+  "round_trip_byte_identical": true,
+  "wrong_source_rejected": true,
+  "rom_included": false
+}

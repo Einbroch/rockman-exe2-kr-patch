@@ -1,5 +1,17 @@
 # Handoff
 
+## [2026-11-29] [graphics] [V0.9.32]
+
+- 사용자 로고 교체 두 번. 첫 번째는 HD 그림(1717x916, `analysis/title_logo_ko_hd_user_redraw.webp`)을 7.154배로 줄여 넣었다(`tools/fit_hd_title_logo.py`, 스크래치 경로라 그대로는 안 돈다).
+- 최종: 사용자가 준 화면 해상도 그림 `analysis/title_logo_ko_user_v2.png`(236x126 RGBA, 배경 반투명 검정)로 교체했다. 도구 `tools/fit_title_logo_png.py 그림 1 6 미리보기.png`.
+  - 위치 (x=1, y=6)은 2·빨간 공 경계를 원본과 대조해 정했다. 1:1 로 넣고 원본 층 팔레트로 양자화했다.
+  - 로고 마스크는 가장자리에서 검정·초록 격자를 흘려 지우고 구멍을 채운 것이다. 그림 속 초록 격자 조각은 버리고 게임 격자를 쓴다.
+  - 그림의 얇은 가로 띠(게임 y 84~89)가 원래 굵은 띠(54~73)를 대신한다. 옛 띠 행은 로고 밖을 격자로 바꿨다. 얇은 띠 양 끝의 흐려지는 3칸은 띠 색으로 바꿔 화면 끝까지 이었다.
+  - 고리 안 검정은 원본이 투명(0)인 자리면 0 으로 둬 BG2 가 비친다. 옛 로고 자리 중 새 로고 밖은 격자로 복원했다.
+- 결과 `poc/output/exe2_rev1_kr_v0_9_32_logo.gba`, SHA-256 `92b08ad7a640a63de052d2c7c71b73ca87c23d31ae8d0079332d47d22793e1bf`. 정적·내용 QA `PASS (bench)`. Mesen 세이브 없이 부팅해 타이틀·메뉴 정상(`analysis/exe2_rev1_kr_v0_9_32_title_ingame.png`).
+- 작업 폴더 이름이 `Rockman exe 2` 로 바뀌었다. 빌드 스크립트는 스크래치에 새로 만들었다.
+- 배포 파일: `dist/EXE2_Rev1_KR_V0.9.32_NewLogo.zip` 940,414 B(`39f394e6...`), `.xdelta` 417,241 B(`57cce4a2...`). 사용자 요청으로 v0.9.32 프리릴리스 게시, 노트 `analysis/github_release_v0932_notes.md`. `tools/fit_hd_title_logo.py` 와 HD 그림은 최종 결과에 안 쓰여 커밋하지 않았다.
+
 ## [2026-10-03] [github-publication] [v0.9.31]
 
 - V0.9.31 프리릴리스 게시 완료: https://github.com/Einbroch/rockman-exe2-kr-patch/releases/tag/v0.9.31 (release ID 402521967). 태그 `v0.9.31`(주석 태그)는 커밋 `486ec781d088e3b7e58c6fbe80d54ff185d24f1b`, 소스도 같은 커밋으로 main 에 푸시했다.
